@@ -1,0 +1,28 @@
+#include<iostream>
+using namespace std;
+int main(){
+    float a,b;
+    char op;
+    cout<<"Enter the problem : ";
+    cin>>a>>op>>b;
+    if(op == '+') {
+     cout<<"ADD: " << endl;
+     cout <<"A = " << a << endl << " B = "   << b << endl << "A + B = " << " " << a + b;
+    }
+     else if(op == '-') {
+     cout<<"SUB : " <<endl;
+     cout<< "A = " << a << endl << "B = " << b <<endl << "A - B = " <<" " << a - b;
+     }
+    else if(op == '*') {
+     cout<<"MUL : "<<endl;
+     cout<<"A = " << a << endl << "B = " << b <<endl << "A * B = " << " " << a * b;
+     }
+    else  if(op == '/' && b != 0){
+        cout<<"DIV: " <<endl;
+     cout<<"A = "<<a << endl<< "B = "<<b <<endl<<"A / B = "<<" " << a / b;
+     
+    }
+    else {
+        cout<<"Not divisble";
+    }
+}
