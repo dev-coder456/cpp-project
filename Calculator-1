@@ -1,0 +1,37 @@
+#include<iostream>
+using namespace std;
+
+int main() {
+    int x,y;
+    char op;
+    cout<<"Enter the first number : ";
+    cin>>x;
+    cout<<"Enter the operator (+, -. *, /) : ";
+    cin>>op;
+    cout<<"Enter the second number : ";
+    cin>>y;
+    switch(op){
+        case  '+' : 
+        cout << "Add : " << x << " " << '+' << " " << y << " " <<  " = " << x + y ;
+        break;
+        case '-' :
+        cout<<"Sub : " << x <<" " << '-' << " "<< y <<" " << " = " << x - y;
+        break;
+        case '*':
+        cout<<"Mul : "<< x <<" "<<'*' <<" " << y <<" "<<" = " << x * y;
+        break;
+        case '/':
+        if(y != 0){
+        cout<<"Div : "<< x <<" " <<'/' << " " << y <<" "<< " = "<< x / y;
+        }
+        else{
+            "Not Divisble";
+        }
+        break;
+        
+         default:
+    cout<<"Not valid";
+    }
+   
+    
+}
